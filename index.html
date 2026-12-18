@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Someone Special ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(145deg,#180c20,#49213c,#a34d70);
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 35px 22px;
+  max-width: 450px;
+  width: 100%;
+}
+
+.heart {
+  font-size: 65px;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+h1 {
+  font-size: 36px;
+  margin: 22px 0;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #ffe5ef;
+}
+
+button {
+  margin-top: 30px;
+  padding: 15px 28px;
+  border: none;
+  border-radius: 30px;
+  background: #ffb4cf;
+  color: #48172f;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#surprise {
+  display: none;
+  margin-top: 30px;
+  animation: appear 1.5s;
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(20px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+.footer {
+  margin-top: 35px;
+  font-size: 13px;
+  opacity: .7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+
+<p>A little something for you...</p>
+
+<h1>Happy Birthday, My Special Girl!</h1>
+
+<p>
+Today is not just another day.
+It's the day someone incredibly special came into this world.
+</p>
+
+<button onclick="showSurprise()">
+Open Your Surprise 💌
+</button>
+
+<div id="surprise">
+<h1>Dear You, ❤️</h1>
+
+<p>
+I don't know how to put everything into words,
+but I'm genuinely glad that you exist.
+
+Even with all the distance between us,
+you have become someone very special to me.
+
+I hope this new chapter of your life brings
+you endless happiness, beautiful memories
+and everything your heart wishes for.
+
+Never stop being you.
+
+You deserve the whole universe. 🌷
+
+<br><br>
+Happy Birthday, my favourite person.
+</p>
+
+<div class="heart">💗</div>
+</div>
+
+<div class="footer">
+Made with love, just for you.
+</div>
+
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
